@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MAUI-Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+633d1d18e6ce56811369e031a7d5756da7ed612e")]
 [assembly: System.Reflection.AssemblyProductAttribute("MAUI-Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MAUI-Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

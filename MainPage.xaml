@@ -4,29 +4,53 @@
              x:Class="MAUI_Test.MainPage"
              xmlns:viewmodel="clr-namespace:MAUI_Test.ViewModels"
              x:DataType="viewmodel:MainViewModel"
-             Title="Test Example"
+             Title="Test Axos Bank"
              xmlns:models="clr-namespace:MAUI_Test.Models"
+             Style="{DynamicResource HomePage}"
              >
     <ScrollView>
         <VerticalStackLayout
             Padding="30,0"
             Spacing="25">
             
-            <!-- Add more styles -->
-            <CollectionView ItemsSource="{Binding Items}" >
+            <HorizontalStackLayout
+                Margin="20">
+                <Label
+                    Text="Dark Mode"
+                    Padding="15, 5"
+                    ></Label>
+                <Switch
+                    x:Name="SwitchDarkMode"
+                    OnColor="{StaticResource PrimaryDark}"
+                    ThumbColor="{StaticResource White}"
+                    VerticalOptions="Start"
+                    IsToggled="False"
+                    Toggled="ChangeValueSwitch"
+                    >
+                </Switch>
+            </HorizontalStackLayout>
+            
+            <CollectionView 
+                ItemsSource="{Binding Items}"
+                SelectionMode="Single" x:Name="ItemsCollectionView"
+                SelectionChangedCommand="{Binding NavigateDetailsCommand}" 
+                SelectionChangedCommandParameter="{Binding SelectedItem, Source={x:Reference ItemsCollectionView}}">
                 <CollectionView.ItemTemplate>
                   <DataTemplate x:DataType="models:User" >
-                      <StackLayout Padding="2">
-                          <Label
-                              Text="{Binding title, StringFormat='Title: {0}'}"
-                          ></Label>
-                          <Label
-                              Text="{Binding body, StringFormat='Description: {0}'}"
-                          ></Label>
-                      </StackLayout>
-                   
+                      <Frame BackgroundColor="{DynamicResource Background-Cell }" 
+                             CornerRadius="7" 
+                             Padding="10" 
+                             Margin="15" 
+                             HasShadow="True">
+                          <StackLayout>
+                              <Label 
+                                  Text="{Binding title, StringFormat='Title: {0}'}"></Label>
+                              <Label
+                                  LineBreakMode="MiddleTruncation"
+                                  Text="{Binding body, StringFormat='Description: {0}'}"></Label>
+                          </StackLayout>
+                      </Frame>
                   </DataTemplate>
-                
                 </CollectionView.ItemTemplate>
             </CollectionView>
             

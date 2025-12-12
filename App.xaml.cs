@@ -11,4 +11,13 @@ public partial class App : Application
     {
         return new Window(new AppShell());
     }
+
+    protected override void OnStart()
+    {
+        base.OnStart();
+        Application.Current.RequestedThemeChanged += (s, e) =>
+        {
+            AppTheme currentTheme = Application.Current.PlatformAppTheme;
+        };
+    }
 }

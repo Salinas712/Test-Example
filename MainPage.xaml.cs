@@ -14,22 +14,21 @@ public partial class MainPage : ContentPage
         BindingContext = mainViewModel;
     }
 
-    private void OnCounterClicked(object? sender, EventArgs e)
-    {
-        // count++;
-        //
-        // if (count == 1)
-        //     CounterBtn.Text = $"Clicked {count} time";
-        // else
-        //     CounterBtn.Text = $"Clicked {count} times";
-        //
-        // SemanticScreenReader.Announce(CounterBtn.Text);
-    }
-
-
     protected override void OnAppearing() // UI
     {
         base.OnAppearing();
          _model.GetApiData();
+    }
+
+    private void ChangeValueSwitch(Object sender, EventArgs e)
+    {
+        if (SwitchDarkMode.IsToggled)
+        {
+            Application.Current.UserAppTheme = AppTheme.Dark;
+        }
+        else
+        {
+            Application.Current.UserAppTheme = AppTheme.Light;
+        }
     }
 }

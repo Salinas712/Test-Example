@@ -4,11 +4,19 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="MAUI_Test.Pages.DetailsPage"
              xmlns:viewmodel="clr-namespace:MAUI_Test.ViewModels"
-             x:DataType="viewmodel:DetailsViewModel">
+             x:DataType="viewmodel:DetailsViewModel"
+             Title="Details">
     <ContentPage.Content>
-        <StackLayout>
+        <StackLayout
+            VerticalOptions="Start"
+            HorizontalOptions="Center"
+            Margin="30">
             <Label
                 Text="{Binding User.title}"
+                Margin="0,40"
+            ></Label>
+            <Label
+                Text="{Binding User.body}"
             ></Label>
         </StackLayout>
         
