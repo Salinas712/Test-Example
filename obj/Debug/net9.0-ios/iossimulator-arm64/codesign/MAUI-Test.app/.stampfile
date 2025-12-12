@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/martinsalinas/Documents/Projects/Xamarin/MAUI-Test/obj/Debug/net9.0-ios/iossimulator-arm64/Entitlements.xcent /Users/martinsalinas/Documents/Projects/Xamarin/MAUI-Test/bin/Debug/net9.0-ios/iossimulator-arm64/MAUI-Test.app

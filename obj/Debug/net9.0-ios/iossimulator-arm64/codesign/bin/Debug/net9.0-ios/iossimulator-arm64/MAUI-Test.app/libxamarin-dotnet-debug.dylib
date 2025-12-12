@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - /Users/martinsalinas/Documents/Projects/Xamarin/MAUI-Test/bin/Debug/net9.0-ios/iossimulator-arm64/MAUI-Test.app/libxamarin-dotnet-debug.dylib
